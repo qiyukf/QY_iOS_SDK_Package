@@ -76,7 +76,7 @@ typedef NS_ENUM(NSInteger, QYMessagesLoadState) {
 //主题色设置
 
 /**
- *  聊天页面主题色，包括访客气泡填充色、按钮填充色、默认头像填充色、“+”按钮填充色等；默认蓝色
+ *  聊天页面主题色，包括访客气泡填充色、按钮填充色、默认头像填充色、“+”按钮填充色等。默认为 #05756E。
  *  注意：设置主题色会修改部分属性，例如访客默认头像、访客消息气泡等，后续再次修改此类属性会覆盖主题色设置
  */
 @property (nonatomic, strong) UIColor *themeColor;
@@ -226,7 +226,7 @@ typedef NS_ENUM(NSInteger, QYMessagesLoadState) {
 @property (nonatomic, strong) UIColor *messageButtonTextColor;
 
 /**
- *  消息内强提示按钮底色，例如"立即评价"按钮，默认蓝色
+ *  消息内强提示按钮底色，例如"立即评价"按钮，默认为 #05756E
  */
 @property (nonatomic, strong) UIColor *messageButtonBackColor;
 
@@ -285,7 +285,7 @@ typedef NS_ENUM(NSInteger, QYMessagesLoadState) {
  */
 @property (nonatomic, assign) BOOL showImageEntry;
 /**
- * 照片/视频选择页面主题颜色，默认为蓝色
+ * 照片/视频选择页面主题颜色，默认为 #05756E
  */
 @property (nonatomic, strong) UIColor *imagePickerColor;
 
